@@ -1,0 +1,26 @@
+1- Cite quatro exemplos diferentes que podem ser considerados como agregação ou composição (dois de cada)
+R=
+- Agregação:
+  1- Biblioteca — Livros. (Livros podem existir independentemente da biblioteca.)
+  2- Time — Jogadores. (Jogadores existem fora do contexto do time.)
+- Composição:
+  1- Pedido — ItemPedido. (Itens existem somente como parte do pedido.)
+  2- Casa — Cômodos. (Cômodos são parte da casa; sem a casa, não têm sentido isolado.)
+
+2- O que acontece se uma classe for programada como final? E se um atributo for 'setado' como final?
+R= 
+  Quando uma classe e programada como final significa, que ela não pode ser estendida,
+  ou seja, nenhuma outra classe pode herdar dela. E quando um atributo é setado como 
+  final, significa que seu valor não pode ser alterado depois de atribuído.
+
+3- Qual a vantagem de programar um metodo como estático?
+R=
+  A vantagem de programar um método como estático é que ele pode ser chamado sem a 
+  necessidade de criar uma instância da classe. Isso é útil para métodos utilitários 
+  ou funções que não dependem do estado de um objeto específico.
+
+4- Pesquise e cite mais dois metodos que fazem parte da classe Object.
+R=
+  1- toString(): Retorna uma representação em string do objeto.
+  2- equals(Object obj): Compara este objeto com o objeto especificado para ver se são 
+  'iguais' em termos de conteúdo.
